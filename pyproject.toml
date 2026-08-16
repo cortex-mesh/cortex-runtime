@@ -20,7 +20,7 @@ classifiers = [
     "Topic :: System :: Distributed Computing",
 ]
 dependencies = [
-    "pydantic>=2.0",
+    "pydantic>=2.13.4",
     "redis>=5.0",
 ]
 
